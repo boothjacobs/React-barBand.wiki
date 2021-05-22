@@ -27,3 +27,8 @@ GET: display home page
 
 **/albums**
 GET: search route 
+
+**/album/:id/comments**
+* POST: create a comment
+* PUT: edit comment
+* DELETE: delete comment

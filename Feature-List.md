@@ -8,7 +8,7 @@ A user can click on an album anywhere on the site and be directed to that album'
 
 ### Search
 
-In the nav bar is a search bar, with a dropdown menu allowing users to search by song/album title, artist, or original artist. Search results populate a list with album art and track details (for song results)
+In the nav bar is a search bar, with a dropdown menu allowing users to search by song/album title, artist, or original artist. Search results populate a list with album art and track details (for song results). Using the dropdown with an empty search term will populate a "browse" result of all entries in that category.
 
 
 ***
